@@ -1,0 +1,59 @@
+{
+  "reference_size": [
+    218,
+    97
+  ],
+  "candidate_size": [
+    180,
+    80
+  ],
+  "reference_content_bbox": [
+    0,
+    0,
+    204,
+    97
+  ],
+  "candidate_content_bbox": [
+    2,
+    5,
+    179,
+    80
+  ],
+  "reference_content_size": [
+    204,
+    97
+  ],
+  "candidate_content_size": [
+    177,
+    75
+  ],
+  "bbox_aspect_delta": 0.25690721649484516,
+  "content_area_delta": 0.3291388720436628,
+  "canvas_width_delta": 0.1743119266055046,
+  "canvas_height_delta": 0.17525773195876287,
+  "mae": 38.07946014404297,
+  "rmse": 70.16938560213599,
+  "ssim": 0.3048908330433837,
+  "foreground_iou": 0.09569773855488141,
+  "edge_iou": 0.042884990253411304,
+  "worst_tile_mae": 95.7197265625,
+  "mode": "strict",
+  "pass": false,
+  "failures": [
+    "mae=38.08 > 28",
+    "rmse=70.17 > 55",
+    "bbox_aspect_delta=0.2569 > 0.08",
+    "content_area_delta=0.3291 > 0.28",
+    "worst_tile_mae=95.72 > 85",
+    "ssim=0.3049 < 0.78",
+    "foreground_iou=0.0957 < 0.62",
+    "edge_iou=0.04288 < 0.28"
+  ],
+  "reference": "E:\\Mypaper\\Skill\\research-drawio-skill\\example\\protenix-protein-design-pipeline\\reference-crops\\dna-target.png",
+  "candidate": "E:\\Mypaper\\Skill\\research-drawio-skill\\example\\protenix-protein-design-pipeline\\rendered-glyphs\\dna-target.png",
+  "artifacts": {
+    "diff_heatmap": "E:\\Mypaper\\Skill\\research-drawio-skill\\example\\protenix-protein-design-pipeline\\glyph-comparison\\dna-target\\diff-heatmap.png",
+    "foreground_overlay": "E:\\Mypaper\\Skill\\research-drawio-skill\\example\\protenix-protein-design-pipeline\\glyph-comparison\\dna-target\\foreground-overlay.png",
+    "side_by_side": "E:\\Mypaper\\Skill\\research-drawio-skill\\example\\protenix-protein-design-pipeline\\glyph-comparison\\dna-target\\side-by-side.png"
+  }
+}

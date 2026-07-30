@@ -26,7 +26,7 @@ Strict comparison plan:
 
 ## Redraw Rules
 
-- Use `research-drawio-skill` for the actual `.drawio` construction, layout
+- Use `draw-science` for the actual `.drawio` construction, layout
   checks, export, and QA.
 - Override any primitive-composite default for complex recognizable objects:
   those objects use the SVG glyph workflow in `complex-asset-sourcing.md`.
@@ -59,7 +59,7 @@ Strict comparison plan:
 Run:
 
 ```bash
-python skills/research-drawio-skill/scripts/qa_drawio.py path/to/file.drawio
+python skills/draw-science/scripts/qa_drawio.py path/to/file.drawio
 ```
 
 Then inspect:

@@ -18,7 +18,7 @@ description: >-
 
 Add SVG assets to draw.io research figures as evidence-aware visual elements,
 not decorative stickers. This skill follows the `nature-figure` and
-`research-drawio-skill` philosophy: establish the scientific message and visual
+`draw-science` philosophy: establish the scientific message and visual
 role first, decide the SVG source explicitly, then integrate only assets that
 serve the diagram's logic and pass layout/export QA.
 
@@ -112,7 +112,7 @@ bitmap effects, and decorative detail.
 - Keep SVG labels separate from the icon body unless text is a scientific mark.
 - Match the diagram's grid, spacing, color semantics, and connector rules.
 - Run available QA checks and export a draw.io PNG/SVG preview when
-  `research-drawio-skill/scripts/export_drawio_preview.py` is available. Do not
+  `draw-science/scripts/export_drawio_preview.py` is available. Do not
   treat XML validity as sufficient for SVG insertion; the exported preview must
   show the SVG assets rendered, nonblank, unclipped, and not overlapping labels.
 

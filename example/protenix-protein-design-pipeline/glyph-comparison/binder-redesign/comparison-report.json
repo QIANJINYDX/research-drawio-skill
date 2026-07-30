@@ -1,0 +1,58 @@
+{
+  "reference_size": [
+    206,
+    145
+  ],
+  "candidate_size": [
+    170,
+    120
+  ],
+  "reference_content_bbox": [
+    0,
+    0,
+    186,
+    145
+  ],
+  "candidate_content_bbox": [
+    6,
+    4,
+    164,
+    120
+  ],
+  "reference_content_size": [
+    186,
+    145
+  ],
+  "candidate_content_size": [
+    158,
+    116
+  ],
+  "bbox_aspect_delta": 0.07931034482758625,
+  "content_area_delta": 0.3204301075268817,
+  "canvas_width_delta": 0.17475728155339806,
+  "canvas_height_delta": 0.1724137931034483,
+  "mae": 58.456260681152344,
+  "rmse": 76.97106548486256,
+  "ssim": 0.18921748610028818,
+  "foreground_iou": 0.5734115893422769,
+  "edge_iou": 0.0878153725796988,
+  "worst_tile_mae": 98.625,
+  "mode": "strict",
+  "pass": false,
+  "failures": [
+    "mae=58.46 > 28",
+    "rmse=76.97 > 55",
+    "content_area_delta=0.3204 > 0.28",
+    "worst_tile_mae=98.62 > 85",
+    "ssim=0.1892 < 0.78",
+    "foreground_iou=0.5734 < 0.62",
+    "edge_iou=0.08782 < 0.28"
+  ],
+  "reference": "E:\\Mypaper\\Skill\\research-drawio-skill\\example\\protenix-protein-design-pipeline\\reference-crops\\binder-redesign.png",
+  "candidate": "E:\\Mypaper\\Skill\\research-drawio-skill\\example\\protenix-protein-design-pipeline\\rendered-glyphs\\binder-redesign.png",
+  "artifacts": {
+    "diff_heatmap": "E:\\Mypaper\\Skill\\research-drawio-skill\\example\\protenix-protein-design-pipeline\\glyph-comparison\\binder-redesign\\diff-heatmap.png",
+    "foreground_overlay": "E:\\Mypaper\\Skill\\research-drawio-skill\\example\\protenix-protein-design-pipeline\\glyph-comparison\\binder-redesign\\foreground-overlay.png",
+    "side_by_side": "E:\\Mypaper\\Skill\\research-drawio-skill\\example\\protenix-protein-design-pipeline\\glyph-comparison\\binder-redesign\\side-by-side.png"
+  }
+}

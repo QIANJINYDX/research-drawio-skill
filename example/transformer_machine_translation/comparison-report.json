@@ -57,11 +57,11 @@
     "foreground_iou=0.2997 < 0.62",
     "edge_iou=0.04078 < 0.28"
   ],
-  "reference": "E:\\Mypaper\\Skill\\research-drawio-skill\\output\\transformer_machine_translation_reference.png",
-  "candidate": "E:\\Mypaper\\Skill\\research-drawio-skill\\output\\exports\\transformer_machine_translation.png",
+  "reference": "E:\\Mypaper\\Skill\\research-drawio-skill\\example\\transformer_machine_translation\\transformer_machine_translation_reference.png",
+  "candidate": "E:\\Mypaper\\Skill\\research-drawio-skill\\example\\transformer_machine_translation\\exports\\transformer_machine_translation.png",
   "artifacts": {
-    "diff_heatmap": "E:\\Mypaper\\Skill\\research-drawio-skill\\comparison-reports\\transformer_machine_translation\\diff-heatmap.png",
-    "foreground_overlay": "E:\\Mypaper\\Skill\\research-drawio-skill\\comparison-reports\\transformer_machine_translation\\foreground-overlay.png",
-    "side_by_side": "E:\\Mypaper\\Skill\\research-drawio-skill\\comparison-reports\\transformer_machine_translation\\side-by-side.png"
+    "diff_heatmap": "E:\\Mypaper\\Skill\\research-drawio-skill\\example\\transformer_machine_translation\\diff-heatmap.png",
+    "foreground_overlay": "E:\\Mypaper\\Skill\\research-drawio-skill\\example\\transformer_machine_translation\\foreground-overlay.png",
+    "side_by_side": "E:\\Mypaper\\Skill\\research-drawio-skill\\example\\transformer_machine_translation\\side-by-side.png"
   }
 }

@@ -65,7 +65,7 @@ Before inserting a complex SVG into draw.io:
 3. Compare the rendered SVG PNG against the crop:
 
 ```bash
-python skills/research-drawio-skill/scripts/compare_drawio_reference.py reference-crops/concept.png rendered-glyphs/concept.png --mode strict --out-dir glyph-comparison/concept
+python skills/draw-science/scripts/compare_drawio_reference.py reference-crops/concept.png rendered-glyphs/concept.png --mode strict --out-dir glyph-comparison/concept
 ```
 
 4. Inspect `comparison-report.json`, `diff-heatmap.png`,

@@ -72,10 +72,10 @@ Then insert an image cell:
 After insertion, inspect the style string: `image=` must contain no unescaped
 semicolon before the next draw.io style key such as `aspect=` or `strokeColor=`.
 
-Then export a preview through `research-drawio-skill` when available:
+Then export a preview through `draw-science` when available:
 
 ```bash
-python skills/research-drawio-skill/scripts/export_drawio_preview.py path/to/figure.drawio --formats png svg
+python skills/draw-science/scripts/export_drawio_preview.py path/to/figure.drawio --formats png svg
 ```
 
 The preview must show the SVG visibly rendered. If the SVG appears in XML but

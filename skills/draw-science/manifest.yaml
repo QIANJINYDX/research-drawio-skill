@@ -1,4 +1,4 @@
-name: research-drawio-skill
+name: draw-science
 version: 0.3.1
 description: >
   Declarative manifest for a draw.io-first scientific flowchart skill. SKILL.md

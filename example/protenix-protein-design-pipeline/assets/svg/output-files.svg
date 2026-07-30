@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="208" height="118" viewBox="0 0 208 118"><rect x="1" y="1" width="206" height="116" rx="8" fill="none" stroke="none"/>
+<path d="M8 12 H56 L70 26 V103 H8 Z" fill="#FFFFFF" stroke="#A87400" stroke-width="3" stroke-linejoin="round"/>
+<path d="M56 12 V27 H70" fill="none" stroke="#A87400" stroke-width="3"/>
+<line x1="20" y1="68" x2="58" y2="68" stroke="#A87400" stroke-width="2"/>
+<line x1="20" y1="82" x2="50" y2="82" stroke="#A87400" stroke-width="2"/>
+
+<path d="M75 12 H123 L137 26 V103 H75 Z" fill="#FFFFFF" stroke="#C15C1A" stroke-width="3" stroke-linejoin="round"/>
+<path d="M123 12 V27 H137" fill="none" stroke="#C15C1A" stroke-width="3"/>
+<line x1="87" y1="68" x2="125" y2="68" stroke="#C15C1A" stroke-width="2"/>
+<line x1="87" y1="82" x2="117" y2="82" stroke="#C15C1A" stroke-width="2"/>
+
+<path d="M142 12 H190 L204 26 V103 H142 Z" fill="#FFFFFF" stroke="#5B3A8E" stroke-width="3" stroke-linejoin="round"/>
+<path d="M190 12 V27 H204" fill="none" stroke="#5B3A8E" stroke-width="3"/>
+<line x1="154" y1="68" x2="192" y2="68" stroke="#5B3A8E" stroke-width="2"/>
+<line x1="154" y1="82" x2="184" y2="82" stroke="#5B3A8E" stroke-width="2"/>
+</svg>

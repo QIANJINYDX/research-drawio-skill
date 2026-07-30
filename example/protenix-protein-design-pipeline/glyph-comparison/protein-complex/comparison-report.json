@@ -1,0 +1,59 @@
+{
+  "reference_size": [
+    253,
+    217
+  ],
+  "candidate_size": [
+    210,
+    180
+  ],
+  "reference_content_bbox": [
+    0,
+    0,
+    253,
+    217
+  ],
+  "candidate_content_bbox": [
+    16,
+    21,
+    210,
+    163
+  ],
+  "reference_content_size": [
+    253,
+    217
+  ],
+  "candidate_content_size": [
+    194,
+    142
+  ],
+  "bbox_aspect_delta": 0.20029856558707082,
+  "content_area_delta": 0.4982240760641883,
+  "canvas_width_delta": 0.16996047430830039,
+  "canvas_height_delta": 0.17050691244239632,
+  "mae": 46.89457321166992,
+  "rmse": 77.20503975818224,
+  "ssim": 0.3153919184188384,
+  "foreground_iou": 0.1531405472636816,
+  "edge_iou": 0.03907364723960048,
+  "worst_tile_mae": 125.15520477294922,
+  "mode": "strict",
+  "pass": false,
+  "failures": [
+    "mae=46.89 > 28",
+    "rmse=77.21 > 55",
+    "bbox_aspect_delta=0.2003 > 0.08",
+    "content_area_delta=0.4982 > 0.28",
+    "worst_tile_mae=125.2 > 85",
+    "ssim=0.3154 < 0.78",
+    "foreground_iou=0.1531 < 0.62",
+    "edge_iou=0.03907 < 0.28"
+  ],
+  "reference": "E:\\Mypaper\\Skill\\research-drawio-skill\\example\\protenix-protein-design-pipeline\\reference-crops\\protein-complex.png",
+  "candidate": "E:\\Mypaper\\Skill\\research-drawio-skill\\example\\protenix-protein-design-pipeline\\rendered-glyphs\\protein-complex.png",
+  "artifacts": {
+    "diff_heatmap": "E:\\Mypaper\\Skill\\research-drawio-skill\\example\\protenix-protein-design-pipeline\\glyph-comparison\\protein-complex\\diff-heatmap.png",
+    "foreground_overlay": "E:\\Mypaper\\Skill\\research-drawio-skill\\example\\protenix-protein-design-pipeline\\glyph-comparison\\protein-complex\\foreground-overlay.png",
+    "side_by_side": "E:\\Mypaper\\Skill\\research-drawio-skill\\example\\protenix-protein-design-pipeline\\glyph-comparison\\protein-complex\\side-by-side.png"
+  }
+}

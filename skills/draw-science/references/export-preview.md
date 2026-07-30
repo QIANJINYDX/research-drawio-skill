@@ -22,7 +22,7 @@ for Windows CLI compatibility, waits for output files, and probes the exported
 preview:
 
 ```bash
-python skills/research-drawio-skill/scripts/export_drawio_preview.py path/to/figure.drawio --formats png svg
+python skills/draw-science/scripts/export_drawio_preview.py path/to/figure.drawio --formats png svg
 ```
 
 Expected outputs:
@@ -47,7 +47,7 @@ After exporting:
 For traced GPT/imagegen/raster figures, run strict comparison after export:
 
 ```bash
-python skills/research-drawio-skill/scripts/compare_drawio_reference.py reference.png path/to/exports/figure.png --mode strict
+python skills/draw-science/scripts/compare_drawio_reference.py reference.png path/to/exports/figure.png --mode strict
 ```
 
 Use `diff-heatmap.png`, `foreground-overlay.png`, and `tile-mismatches.csv` to

@@ -55,7 +55,7 @@ Use this before final delivery, export, or reviewer-facing revision.
 When Python is available, run:
 
 ```bash
-python skills/research-drawio-skill/scripts/qa_drawio.py path/to/figure.drawio
+python skills/draw-science/scripts/qa_drawio.py path/to/figure.drawio
 ```
 
 Treat any `ERROR` as blocking. Treat `WARN` as a reason to inspect and revise
@@ -64,7 +64,7 @@ the layout unless the warning is clearly explained by the intended design.
 When diagrams.net/draw.io Desktop CLI is available, also run:
 
 ```bash
-python skills/research-drawio-skill/scripts/export_drawio_preview.py path/to/figure.drawio --formats png svg
+python skills/draw-science/scripts/export_drawio_preview.py path/to/figure.drawio --formats png svg
 ```
 
 Inspect the exported PNG/SVG preview before delivery. Treat missing preview
@@ -74,7 +74,7 @@ unexpected raster/rendering failures as blocking for publication-style figures.
 For traced GPT/imagegen/raster references, also run:
 
 ```bash
-python skills/research-drawio-skill/scripts/compare_drawio_reference.py reference.png path/to/exports/figure.png --mode strict
+python skills/draw-science/scripts/compare_drawio_reference.py reference.png path/to/exports/figure.png --mode strict
 ```
 
 Treat strict comparison failures as blocking unless each remaining mismatch is

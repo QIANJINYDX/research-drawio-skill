@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="275" height="95" viewBox="0 0 275 95">
+<rect x="1" y="1" width="273" height="93" rx="10" fill="none" stroke="none"/>
+<path d="M28 52 C28 39,40 30,51 33 C56 23,72 19,83 29 C93 27,104 35,106 47
+         C120 49,130 59,130 72 C130 84,120 91,106 91 H45 C34 91,25 83,25 72
+         C25 63,26 57,28 52 Z"
+      fill="#B7D7F2" stroke="#0F4D92" stroke-width="3"/>
+<line x1="145" y1="62" x2="175" y2="62" stroke="#4D5E6E" stroke-width="2.5"/>
+<path d="M178 62 l-8 -5 v10 z" fill="#4D5E6E"/>
+<path d="M190 70 C199 45,215 40,226 53 C235 65,226 83,242 83 C252 83,257 72,252 64"
+      fill="none" stroke="#0F4D92" stroke-width="4" stroke-linecap="round"/>
+<path d="M214 47 C226 28,246 30,250 50 C253 66,236 77,247 88"
+      fill="none" stroke="#5B3A8E" stroke-width="4" stroke-linecap="round"/>
+<g fill="#9DC3E6" stroke="#0F4D92" stroke-width="1.2">
+  <path d="M197 48 l16 8 l-16 8 z"/>
+  <path d="M207 72 l16 8 l-16 8 z"/>
+</g>
+<g fill="#B8A6D9" stroke="#5B3A8E" stroke-width="1.2">
+  <path d="M232 42 l15 8 l-15 8 z"/>
+  <path d="M240 66 l17 8 l-17 8 z"/>
+</g>
+</svg>

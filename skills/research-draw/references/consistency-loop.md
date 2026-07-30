@@ -91,19 +91,19 @@ silhouette errors remain.
 Run draw.io QA:
 
 ```bash
-python skills/research-drawio-skill/scripts/qa_drawio.py path/to/file.drawio
+python skills/draw-science/scripts/qa_drawio.py path/to/file.drawio
 ```
 
 Then export a visual preview when draw.io Desktop CLI is available:
 
 ```bash
-python skills/research-drawio-skill/scripts/export_drawio_preview.py path/to/file.drawio --formats png svg
+python skills/draw-science/scripts/export_drawio_preview.py path/to/file.drawio --formats png svg
 ```
 
 For close GPT/imagegen/raster imitation, run strict comparison:
 
 ```bash
-python skills/research-drawio-skill/scripts/compare_drawio_reference.py reference.png path/to/exports/file.png --mode strict
+python skills/draw-science/scripts/compare_drawio_reference.py reference.png path/to/exports/file.png --mode strict
 ```
 
 Fix:

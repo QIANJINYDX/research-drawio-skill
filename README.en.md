@@ -10,8 +10,8 @@ scientific schematics in diagrams.net / draw.io.
 
 The recommended two-stage entry point is `research-draw`: it first creates or
 uses a polished raster reference image, then traces that reference into an
-editable `.drawio` diagram with `research-drawio-skill`. Use
-`research-drawio-skill` directly when you already know the diagram structure or
+editable `.drawio` diagram with `draw-science`. Use
+`draw-science` directly when you already know the diagram structure or
 only need to create, revise, audit, export, or QA a draw.io source file.
 
 The skill is designed for research-paper figures such as method pipelines,
@@ -48,89 +48,21 @@ original SVGs when network assets are unsuitable or unavailable.
 - Mechanism and graphical abstract diagrams for manuscripts
 - SVG/PDF-ready publication exports with QA-oriented guidance
 
-## Examples
+## Installation
 
-### GAN Handwritten Digit Generation
+### Install through a Codex conversation (recommended)
 
-`example/gan-handwritten-digits/gan-handwritten-digits.drawio` demonstrates the
-two-stage `research-draw` workflow: create a raster scientific reference image,
-redraw it as editable draw.io primitives, export the draw.io preview, then run
-strict visual comparison for multiple iterations.
-
-Input used in Codex:
+Send the following message in a Codex conversation:
 
 ```text
-使用$research-draw 帮我绘制一个使用GAN进行手写数字生成的图，科研风格
+Use $skill-installer to install skills/research-draw, skills/draw-science,
+and skills/add-svg from https://github.com/QIANJINYDX/research-drawio-skill.
 ```
 
-Reference image:
+The newly installed skills will be available on your next turn. If they do not
+appear, restart Codex.
 
-![GAN handwritten digit reference](assets/reference-images/gan-handwritten-digits-reference.png)
-
-Skill execution flow:
-
-1. `research-draw` established the scientific message, topology, visual
-   vocabulary, output contract, and consistency-loop requirement.
-2. `imagegen` produced the raster reference image used only as a composition and
-   geometry guide.
-3. `research-drawio-skill` rebuilt the figure as editable draw.io modules:
-   latent-noise table, generator layers, generated and real digit tiles,
-   discriminator layers, probability mini-chart, and dashed loss-feedback route.
-4. `qa_drawio.py` checked the `.drawio` source. Result:
-   `OK XML parsed; vertices=99 edges=16 warnings=0`.
-5. `export_drawio_preview.py` exported PNG and SVG previews with draw.io Desktop
-   CLI.
-6. `compare_drawio_reference.py` ran strict raster comparison for three recorded
-   iterations, producing metrics, tile mismatch CSVs, region mismatch CSVs,
-   heatmaps, foreground overlays, and side-by-side images.
-
-Final editable output preview:
-
-![GAN handwritten digit draw.io output](example/gan-handwritten-digits/exports/gan-handwritten-digits.png)
-
-Strict comparison evidence:
-
-![GAN strict comparison side by side](example/gan-handwritten-digits/comparison-final/side-by-side.png)
-
-Pixel-difference heatmap:
-
-![GAN strict comparison diff heatmap](example/gan-handwritten-digits/comparison-final/diff-heatmap.png)
-
-Foreground overlap audit:
-
-![GAN strict comparison foreground overlay](example/gan-handwritten-digits/comparison-final/foreground-overlay.png)
-
-Final artifacts:
-
-- Editable source:
-  `example/gan-handwritten-digits/gan-handwritten-digits.drawio`
-- PNG preview:
-  `example/gan-handwritten-digits/exports/gan-handwritten-digits.png`
-- SVG preview:
-  `example/gan-handwritten-digits/exports/gan-handwritten-digits.svg`
-- Trace notes:
-  `example/gan-handwritten-digits/trace-notes.md`
-- Strict comparison report:
-  `example/gan-handwritten-digits/comparison-final/comparison-report.json`
-
-Final strict-comparison status is `not passed`: the worst remaining mismatch is
-the `Real digits` region, and the final strict metrics are `mae=17.6241`,
-`ssim=0.7582`, `foreground_iou=0.7678`, `edge_iou=0.0764`, and
-`worst_tile_mae=105.0931`. The example keeps those QA artifacts visible so the
-remaining mismatch can be inspected rather than treated as a completed pixel
-match.
-
-## More Examples
-
-| Prompt | GPT-generated image | Pixel-difference heatmap | draw.io output |
-|---|---|---|---|
-| 使用$research-draw 帮我绘制一个使用GAN进行手写数字生成的图，科研风格 | <img src="assets/reference-images/gan-handwritten-digits-reference.png" alt="GAN reference" width="180"> | <img src="example/gan-handwritten-digits/comparison-final/diff-heatmap.png" alt="GAN diff heatmap" width="180"> | <img src="example/gan-handwritten-digits/exports/gan-handwritten-digits.png" alt="GAN draw.io output" width="180"> |
-| 使用$research-draw 帮我绘制一个使用ResNet进行猫狗图像分类的图，科研风格 | <img src="example/resnet_cat_dog_classification/resnet_cat_dog_reference.png" alt="ResNet cat dog reference" width="180"> | <img src="example/resnet_cat_dog_classification/comparison_iter3/diff-heatmap.png" alt="ResNet cat dog diff heatmap" width="180"> | <img src="example/resnet_cat_dog_classification/exports/resnet_cat_dog_classification.png" alt="ResNet cat dog draw.io output" width="180"> |
-| 使用$research-draw 帮我绘制一个使用Transformer进行机器翻译的图，科研风格 | <img src="example/transformer_machine_translation_reference.png" alt="Transformer reference" width="180"> | <img src="example/transformer_machine_translation/diff-heatmap.png" alt="Transformer diff heatmap" width="180"> | <img src="example/transformer_machine_translation/exports/transformer_machine_translation.png" alt="Transformer draw.io output" width="180"> |
-| 使用$research-draw 帮我绘制一个使用U-Net进行医学图像分割的图，科研风格 | <img src="example/unet-medical-segmentation/reference-unet-medical-segmentation.png" alt="U-Net medical segmentation reference" width="180"> | <img src="example/unet-medical-segmentation/comparison-iter5/diff-heatmap.png" alt="U-Net medical segmentation diff heatmap" width="180"> | <img src="example/unet-medical-segmentation/exports/unet-medical-segmentation.png" alt="U-Net medical segmentation draw.io output" width="180"> |
-| 使用$research-draw 帮我绘制一个使用多组学数据整合进行疾病分型的图，科研风格 | <img src="example/multiomics-disease-subtyping/multiomics-disease-subtyping-reference.png" alt="Multi-omics disease subtyping reference" width="180"> | <img src="example/multiomics-disease-subtyping/comparison-iter3/diff-heatmap.png" alt="Multi-omics disease subtyping diff heatmap" width="180"> | <img src="example/multiomics-disease-subtyping/exports/multiomics-disease-subtyping.png" alt="Multi-omics disease subtyping draw.io output" width="180"> |
-
-## Installation
+### Manual installation
 
 Copy the skill folders you want into your Codex skills directory. For the full
 workflow, install all three:
@@ -141,8 +73,8 @@ Copy-Item -Recurse -Force `
   "$env:USERPROFILE\.codex\skills\research-draw"
 
 Copy-Item -Recurse -Force `
-  "skills\research-drawio-skill" `
-  "$env:USERPROFILE\.codex\skills\research-drawio-skill"
+  "skills\draw-science" `
+  "$env:USERPROFILE\.codex\skills\draw-science"
 
 Copy-Item -Recurse -Force `
   "skills\add-svg" `
@@ -153,8 +85,21 @@ On macOS or Linux:
 
 ```bash
 mkdir -p ~/.codex/skills
-cp -R skills/{research-draw,research-drawio-skill,add-svg} ~/.codex/skills/
+cp -R skills/{research-draw,draw-science,add-svg} ~/.codex/skills/
 ```
+
+For complete examples, execution details, and visual comparisons, see the
+[examples document](docx/examples.en.md).
+
+## Examples
+
+| Prompt | GPT-generated image | Pixel-difference heatmap | draw.io output |
+|---|---|---|---|
+| 使用$research-draw 帮我绘制一个使用GAN进行手写数字生成的图，科研风格 | <img src="assets/reference-images/gan-handwritten-digits-reference.png" alt="GAN reference" width="180"> | <img src="example/gan-handwritten-digits/comparison-final/diff-heatmap.png" alt="GAN diff heatmap" width="180"> | <img src="example/gan-handwritten-digits/exports/gan-handwritten-digits.png" alt="GAN draw.io output" width="180"> |
+| 使用$research-draw 帮我绘制一个使用ResNet进行猫狗图像分类的图，科研风格 | <img src="example/resnet_cat_dog_classification/resnet_cat_dog_reference.png" alt="ResNet cat dog reference" width="180"> | <img src="example/resnet_cat_dog_classification/comparison_iter3/diff-heatmap.png" alt="ResNet cat dog diff heatmap" width="180"> | <img src="example/resnet_cat_dog_classification/exports/resnet_cat_dog_classification.png" alt="ResNet cat dog draw.io output" width="180"> |
+| 使用$research-draw 帮我绘制一个使用Transformer进行机器翻译的图，科研风格 | <img src="example/transformer_machine_translation/transformer_machine_translation_reference.png" alt="Transformer reference" width="180"> | <img src="example/transformer_machine_translation/diff-heatmap.png" alt="Transformer diff heatmap" width="180"> | <img src="example/transformer_machine_translation/exports/transformer_machine_translation.png" alt="Transformer draw.io output" width="180"> |
+| 使用$research-draw 帮我绘制一个使用U-Net进行医学图像分割的图，科研风格 | <img src="example/unet-medical-segmentation/reference-unet-medical-segmentation.png" alt="U-Net medical segmentation reference" width="180"> | <img src="example/unet-medical-segmentation/comparison-iter5/diff-heatmap.png" alt="U-Net medical segmentation diff heatmap" width="180"> | <img src="example/unet-medical-segmentation/exports/unet-medical-segmentation.png" alt="U-Net medical segmentation draw.io output" width="180"> |
+| 使用$research-draw 帮我绘制一个使用多组学数据整合进行疾病分型的图，科研风格 | <img src="example/multiomics-disease-subtyping/multiomics-disease-subtyping-reference.png" alt="Multi-omics disease subtyping reference" width="180"> | <img src="example/multiomics-disease-subtyping/comparison-iter3/diff-heatmap.png" alt="Multi-omics disease subtyping diff heatmap" width="180"> | <img src="example/multiomics-disease-subtyping/exports/multiomics-disease-subtyping.png" alt="Multi-omics disease subtyping draw.io output" width="180"> |
 
 ## Design Philosophy
 
@@ -198,7 +143,7 @@ Every diagram starts with:
 - `references/consistency-loop.md`: iterative export, strict comparison, and
   repair loop before delivery.
 
-`research-drawio-skill`:
+`draw-science`:
 
 - `SKILL.md`: main trigger metadata and routing protocol.
 - `manifest.yaml`: declares always-loaded core files and on-demand references.
@@ -256,7 +201,7 @@ python "$env:USERPROFILE\.codex\skills\.system\skill-creator\scripts\quick_valid
   "skills\research-draw"
 
 python "$env:USERPROFILE\.codex\skills\.system\skill-creator\scripts\quick_validate.py" `
-  "skills\research-drawio-skill"
+  "skills\draw-science"
 
 python "$env:USERPROFILE\.codex\skills\.system\skill-creator\scripts\quick_validate.py" `
   "skills\add-svg"
@@ -274,18 +219,18 @@ Chinese trigger phrases.
 To inspect a generated `.drawio` file:
 
 ```powershell
-python "skills\research-drawio-skill\scripts\qa_drawio.py" `
+python "skills\draw-science\scripts\qa_drawio.py" `
   "example\gan-handwritten-digits\gan-handwritten-digits.drawio"
 ```
 
 ```powershell
-python "skills\research-drawio-skill\scripts\export_drawio_preview.py" `
+python "skills\draw-science\scripts\export_drawio_preview.py" `
   "example\gan-handwritten-digits\gan-handwritten-digits.drawio" `
   --formats png svg
 ```
 
 ```powershell
-python "skills\research-drawio-skill\scripts\compare_drawio_reference.py" `
+python "skills\draw-science\scripts\compare_drawio_reference.py" `
   "assets\reference-images\gan-handwritten-digits-reference.png" `
   "example\gan-handwritten-digits\exports\gan-handwritten-digits.png" `
   --mode strict `

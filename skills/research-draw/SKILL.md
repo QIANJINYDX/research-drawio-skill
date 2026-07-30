@@ -3,7 +3,7 @@ name: research-draw
 description: >-
   Two-stage workflow for publication-style scientific schematics: generate or
   use a raster reference with imagegen/PNG/JPG/WebP, then trace it into an
-  editable diagrams.net/draw.io file using research-drawio-skill. Use for
+  editable diagrams.net/draw.io file using draw-science. Use for
   Nature-style scientific illustrations, graphical abstracts, model or mechanism
   schematics, biomedical workflows, AI architecture figures, and paper-style
   visual drafts that should become editable .drawio source. For complex
@@ -26,8 +26,8 @@ geometry guide, not the final source of truth.
 
 1. Use `imagegen` for the reference-image stage only when no suitable raster
    reference already exists.
-2. Use `research-drawio-skill` for the draw.io tracing stage.
-3. During the draw.io stage, use `research-drawio-skill` for layout, XML,
+2. Use `draw-science` for the draw.io tracing stage.
+3. During the draw.io stage, use `draw-science` for layout, XML,
    export, and QA, but override its primitive-glyph default for complex
    recognizable elements with this skill's SVG glyph workflow.
 4. Do not embed the generated bitmap as the final diagram body unless the user
@@ -52,9 +52,9 @@ geometry guide, not the final source of truth.
 7. After the final strict pixel comparison, run the final text completeness
    audit in `references/consistency-loop.md` before claiming delivery.
 8. For GPT/imagegen/raster tracing where close imitation matters, make the
-   draw.io stage load `research-drawio-skill` strict visual comparison rules.
+   draw.io stage load `draw-science` strict visual comparison rules.
 9. If formulas appear, make the draw.io stage load the math reference from
-   `research-drawio-skill`.
+   `draw-science`.
 10. If online SVG assets are needed during the draw.io stage, use the local
    `add-svg` skill and follow its source gate. If self-designed SVG glyphs are
    sufficient, author them directly under the complex asset workflow.
@@ -125,4 +125,4 @@ QA: draw.io validation result and remaining risks
 ```
 
 If image generation is unavailable, skip the raster stage only after stating the
-blocker, then proceed with `research-drawio-skill` directly.
+blocker, then proceed with `draw-science` directly.

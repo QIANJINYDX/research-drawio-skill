@@ -8,7 +8,8 @@ Figure type: Method architecture schematic.
 
 Audience/journal style: Research-paper figure, white background, restrained Nature-style palette, editable vector primitives.
 
-Final output: `output/transformer_machine_translation.drawio` with SVG and PNG previews in `output/exports/`.
+Final output: `example/transformer_machine_translation/transformer_machine_translation.drawio`
+with SVG and PNG previews in `example/transformer_machine_translation/exports/`.
 
 Reference image role: Composition and module-hierarchy guide only.
 
@@ -41,7 +42,8 @@ Complex asset policy: No real-world or complex recognizable assets were needed. 
 
 ## Asset Notes
 
-- Reference image: `output/transformer_machine_translation_reference.png`.
+- Reference image:
+  `example/transformer_machine_translation/transformer_machine_translation_reference.png`.
 - Reference source: generated with the built-in imagegen tool as a composition guide.
 - External assets: none.
 - SVG assets: none.
@@ -51,11 +53,14 @@ Complex asset policy: No real-world or complex recognizable assets were needed. 
 
 ### Iteration 1
 
-Reference compared: `output/transformer_machine_translation_reference.png`.
+Reference compared:
+`example/transformer_machine_translation/transformer_machine_translation_reference.png`.
 
-Draw.io file: `output/transformer_machine_translation.drawio`.
+Draw.io file:
+`example/transformer_machine_translation/transformer_machine_translation.drawio`.
 
-Exported preview: `output/exports/transformer_machine_translation.png`.
+Exported preview:
+`example/transformer_machine_translation/exports/transformer_machine_translation.png`.
 
 Geometry mismatches: Candidate content height was shorter than reference; decoder attention examples were too far right.
 
@@ -73,9 +78,11 @@ Stop reason: Continued to iteration 2.
 
 ### Iteration 2
 
-Reference compared: `output/transformer_machine_translation_reference.png`.
+Reference compared:
+`example/transformer_machine_translation/transformer_machine_translation_reference.png`.
 
-Exported preview: `output/exports/transformer_machine_translation.png`.
+Exported preview:
+`example/transformer_machine_translation/exports/transformer_machine_translation.png`.
 
 Geometry mismatches: Encoder self-attention example box still differed in width and internal edge density.
 
@@ -93,9 +100,11 @@ Stop reason: Continued to iteration 3.
 
 ### Iteration 3
 
-Reference compared: `output/transformer_machine_translation_reference.png`.
+Reference compared:
+`example/transformer_machine_translation/transformer_machine_translation_reference.png`.
 
-Exported preview: `output/exports/transformer_machine_translation.png`.
+Exported preview:
+`example/transformer_machine_translation/exports/transformer_machine_translation.png`.
 
 Geometry mismatches: Candidate content height remained shorter; strict bbox aspect delta remained above threshold.
 
@@ -114,13 +123,15 @@ Stop reason: Final artifact is delivered as an editable scientific schematic wit
 ## QA Summary
 
 - Draw.io XML QA: parsed successfully.
-- Final default QA command: `python skills/research-drawio-skill/scripts/qa_drawio.py output/transformer_machine_translation.drawio`.
+- Final default QA command:
+  `python skills/draw-science/scripts/qa_drawio.py example/transformer_machine_translation/transformer_machine_translation.drawio`.
 - Final default QA result: `OK XML parsed; vertices=427 edges=29 warnings=396`.
-- Fine-grid QA command: `python skills/research-drawio-skill/scripts/qa_drawio.py output/transformer_machine_translation.drawio --grid 2`.
+- Fine-grid QA command:
+  `python skills/draw-science/scripts/qa_drawio.py example/transformer_machine_translation/transformer_machine_translation.drawio --grid 2`.
 - Fine-grid QA result: parsed successfully with 80 warnings.
 - Preview export: PNG and SVG exported successfully.
 - Strict comparison: not passed.
-- Final strict report directory: `comparison-reports/transformer_machine_translation/`.
+- Final strict report directory: `example/transformer_machine_translation/`.
 
 ## Remaining Risks
 

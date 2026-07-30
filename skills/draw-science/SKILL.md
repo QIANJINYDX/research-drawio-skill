@@ -1,5 +1,5 @@
 ---
-name: research-drawio-skill
+name: draw-science
 description: >-
   Create, revise, audit, and export publication-style scientific flowcharts and
   schematic workflows in diagrams.net/draw.io. Use for research-paper
@@ -16,7 +16,7 @@ description: >-
   generic business diagrams, or illustration-first artwork.
 ---
 
-# Research Draw.io Skill
+# Draw Science
 
 Build scientific flowcharts as visual arguments, not decorative process maps.
 The diagram must make a paper's method, mechanism, cohort flow, model

@@ -1,0 +1,58 @@
+{
+  "reference_size": [
+    325,
+    73
+  ],
+  "candidate_size": [
+    270,
+    60
+  ],
+  "reference_content_bbox": [
+    0,
+    0,
+    325,
+    73
+  ],
+  "candidate_content_bbox": [
+    10,
+    1,
+    266,
+    60
+  ],
+  "reference_content_size": [
+    325,
+    73
+  ],
+  "candidate_content_size": [
+    256,
+    59
+  ],
+  "bbox_aspect_delta": 0.11307174367308992,
+  "content_area_delta": 0.36337197049525816,
+  "canvas_width_delta": 0.16923076923076924,
+  "canvas_height_delta": 0.1780821917808219,
+  "mae": 46.274803161621094,
+  "rmse": 70.62199246914874,
+  "ssim": 0.33294459446670954,
+  "foreground_iou": 0.1612702795995858,
+  "edge_iou": 0.041085840058694055,
+  "worst_tile_mae": 79.43209838867188,
+  "mode": "strict",
+  "pass": false,
+  "failures": [
+    "mae=46.27 > 28",
+    "rmse=70.62 > 55",
+    "bbox_aspect_delta=0.1131 > 0.08",
+    "content_area_delta=0.3634 > 0.28",
+    "ssim=0.3329 < 0.78",
+    "foreground_iou=0.1613 < 0.62",
+    "edge_iou=0.04109 < 0.28"
+  ],
+  "reference": "E:\\Mypaper\\Skill\\research-drawio-skill\\example\\protenix-protein-design-pipeline\\reference-crops\\af3-validation.png",
+  "candidate": "E:\\Mypaper\\Skill\\research-drawio-skill\\example\\protenix-protein-design-pipeline\\rendered-glyphs\\af3-validation.png",
+  "artifacts": {
+    "diff_heatmap": "E:\\Mypaper\\Skill\\research-drawio-skill\\example\\protenix-protein-design-pipeline\\glyph-comparison\\af3-validation\\diff-heatmap.png",
+    "foreground_overlay": "E:\\Mypaper\\Skill\\research-drawio-skill\\example\\protenix-protein-design-pipeline\\glyph-comparison\\af3-validation\\foreground-overlay.png",
+    "side_by_side": "E:\\Mypaper\\Skill\\research-drawio-skill\\example\\protenix-protein-design-pipeline\\glyph-comparison\\af3-validation\\side-by-side.png"
+  }
+}

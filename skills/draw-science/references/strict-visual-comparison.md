@@ -15,13 +15,13 @@ problems are surfaced before delivery.
 First export the draw.io preview:
 
 ```bash
-python skills/research-drawio-skill/scripts/export_drawio_preview.py path/to/figure.drawio --formats png svg
+python skills/draw-science/scripts/export_drawio_preview.py path/to/figure.drawio --formats png svg
 ```
 
 Then compare the exported PNG against the reference:
 
 ```bash
-python skills/research-drawio-skill/scripts/compare_drawio_reference.py reference.png path/to/exports/figure.png --mode strict
+python skills/draw-science/scripts/compare_drawio_reference.py reference.png path/to/exports/figure.png --mode strict
 ```
 
 The script writes:
@@ -48,7 +48,7 @@ For named module checks, create a small JSON file from the trace notes:
 Then run:
 
 ```bash
-python skills/research-drawio-skill/scripts/compare_drawio_reference.py reference.png path/to/exports/figure.png --mode strict --regions-json regions.json
+python skills/draw-science/scripts/compare_drawio_reference.py reference.png path/to/exports/figure.png --mode strict --regions-json regions.json
 ```
 
 ## Modes

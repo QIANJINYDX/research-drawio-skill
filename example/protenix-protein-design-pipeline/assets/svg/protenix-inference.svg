@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="190" height="150" viewBox="0 0 190 150">
+<rect x="1" y="1" width="188" height="148" rx="10" fill="none" stroke="none"/>
+<path d="M34 61 C34 45,48 35,62 38 C68 24,88 18,102 31 C112 27,127 32,132 46
+         C149 47,160 60,160 76 C160 93,146 105,128 105 H54 C40 105,28 95,28 82
+         C28 72,31 66,34 61 Z"
+      fill="#EEE8FA" stroke="#5B3A8E" stroke-width="3"/>
+<rect x="45" y="92" width="112" height="45" rx="7" fill="#8E75B8"
+      stroke="#5B3A8E" stroke-width="3"/>
+<g fill="#E8E1F4" stroke="#5B3A8E" stroke-width="2">
+  <circle cx="82" cy="115" r="15"/>
+  <circle cx="122" cy="115" r="15"/>
+</g>
+<g stroke="#5B3A8E" stroke-width="2">
+  <line x1="82" y1="100" x2="82" y2="130"/>
+  <line x1="67" y1="115" x2="97" y2="115"/>
+  <line x1="122" y1="100" x2="122" y2="130"/>
+  <line x1="107" y1="115" x2="137" y2="115"/>
+</g>
+<line x1="94" y1="105" x2="94" y2="82" stroke="#4D5E6E" stroke-width="2"/>
+<g stroke="#5B3A8E" stroke-width="3">
+  <line x1="41" y1="102" x2="30" y2="102"/>
+  <line x1="41" y1="117" x2="30" y2="117"/>
+  <line x1="41" y1="132" x2="30" y2="132"/>
+</g>
+</svg>

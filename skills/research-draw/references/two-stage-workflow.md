@@ -44,7 +44,7 @@ user asks. Treat the existing image as the geometry target and load
 
 ## Stage 2: Draw.io Trace
 
-Use `research-drawio-skill` to rebuild the figure as `.drawio`:
+Use `draw-science` to rebuild the figure as `.drawio`:
 
 - Translate the reference image into modules, nodes, glyphs, connectors, and
   labels.

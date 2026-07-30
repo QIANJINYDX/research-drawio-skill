@@ -1,4 +1,4 @@
-# Research Draw.io Style Guide
+# Draw Science Style Guide
 
 Use this guide when creating or polishing a paper-style flowchart.
 

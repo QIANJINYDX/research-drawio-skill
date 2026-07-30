@@ -52,5 +52,5 @@ QA performed:
 Remaining user selection needed:
 ```
 
-If `research-drawio-skill/scripts/export_drawio_preview.py` is available, include
+If `draw-science/scripts/export_drawio_preview.py` is available, include
 the exported preview paths and state whether the SVGs rendered in the preview.

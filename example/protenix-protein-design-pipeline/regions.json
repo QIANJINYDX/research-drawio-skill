@@ -1,0 +1,65 @@
+[
+  {
+    "name": "target inputs",
+    "bbox": [
+      36,
+      84,
+      290,
+      459
+    ]
+  },
+  {
+    "name": "LigandMPNN redesign",
+    "bbox": [
+      398,
+      84,
+      314,
+      459
+    ]
+  },
+  {
+    "name": "Protenix inference and confidence",
+    "bbox": [
+      772,
+      84,
+      579,
+      459
+    ]
+  },
+  {
+    "name": "confidence filtering",
+    "bbox": [
+      1412,
+      84,
+      374,
+      459
+    ]
+  },
+  {
+    "name": "high-confidence outputs",
+    "bbox": [
+      1846,
+      84,
+      290,
+      362
+    ]
+  },
+  {
+    "name": "optional AF3 validation",
+    "bbox": [
+      1677,
+      495,
+      435,
+      181
+    ]
+  },
+  {
+    "name": "iterative redesign loop",
+    "bbox": [
+      531,
+      555,
+      1086,
+      121
+    ]
+  }
+]

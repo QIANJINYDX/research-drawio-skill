@@ -1,0 +1,59 @@
+{
+  "reference_size": [
+    181,
+    265
+  ],
+  "candidate_size": [
+    150,
+    220
+  ],
+  "reference_content_bbox": [
+    0,
+    0,
+    181,
+    265
+  ],
+  "candidate_content_bbox": [
+    60,
+    6,
+    150,
+    220
+  ],
+  "reference_content_size": [
+    181,
+    265
+  ],
+  "candidate_content_size": [
+    90,
+    214
+  ],
+  "bbox_aspect_delta": 0.26245812026097687,
+  "content_area_delta": 0.5984572083811113,
+  "canvas_width_delta": 0.1712707182320442,
+  "canvas_height_delta": 0.16981132075471697,
+  "mae": 39.47318649291992,
+  "rmse": 65.36318308593148,
+  "ssim": 0.49135401880951174,
+  "foreground_iou": 0.08278603525751815,
+  "edge_iou": 0.02888655462184874,
+  "worst_tile_mae": 91.2212142944336,
+  "mode": "strict",
+  "pass": false,
+  "failures": [
+    "mae=39.47 > 28",
+    "rmse=65.36 > 55",
+    "bbox_aspect_delta=0.2625 > 0.08",
+    "content_area_delta=0.5985 > 0.28",
+    "worst_tile_mae=91.22 > 85",
+    "ssim=0.4914 < 0.78",
+    "foreground_iou=0.08279 < 0.62",
+    "edge_iou=0.02889 < 0.28"
+  ],
+  "reference": "E:\\Mypaper\\Skill\\research-drawio-skill\\example\\protenix-protein-design-pipeline\\reference-crops\\confidence-filter.png",
+  "candidate": "E:\\Mypaper\\Skill\\research-drawio-skill\\example\\protenix-protein-design-pipeline\\rendered-glyphs\\confidence-filter.png",
+  "artifacts": {
+    "diff_heatmap": "E:\\Mypaper\\Skill\\research-drawio-skill\\example\\protenix-protein-design-pipeline\\glyph-comparison\\confidence-filter\\diff-heatmap.png",
+    "foreground_overlay": "E:\\Mypaper\\Skill\\research-drawio-skill\\example\\protenix-protein-design-pipeline\\glyph-comparison\\confidence-filter\\foreground-overlay.png",
+    "side_by_side": "E:\\Mypaper\\Skill\\research-drawio-skill\\example\\protenix-protein-design-pipeline\\glyph-comparison\\confidence-filter\\side-by-side.png"
+  }
+}

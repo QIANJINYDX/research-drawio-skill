@@ -3,7 +3,7 @@
   <h1>research-drawio-skill</h1>
 </div>
 
-**语言：** 中文 | [English](README.en.md)
+**文档语言：** 简体中文（默认） | [English](README.en.md)
 
 `research-drawio-skill` 是一个面向 Codex 的 skill 套件，用于在 diagrams.net /
 draw.io 中创建论文发表风格的科研流程图和机制示意图。
